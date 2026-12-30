@@ -1,0 +1,99 @@
+{
+  "project": "الكيمياء الحيوية الزراعية 1 - جامعة أسوان",
+  "target_generator": "Nano Banana (Gemini Image Generation)",
+  "design_rules": {
+    "no_arabic_text_in_image": true,
+    "no_complex_chemical_formulas": true,
+    "overlay_strategy": "All Arabic annotations and exam captions are overlaid via HTML/CSS for 100% sharp rendering in screen and PDF print.",
+    "aspect_ratio": "16:9",
+    "style_system": "Clean modern flat-vector scientific editorial infographic, crisp white background (#FFFFFF), subtle slate outlines (#1E293B), emerald (#059669), royal blue (#2563EB), amber (#D97706), and coral (#DC2626) accents, high print contrast, zero text clutter."
+  },
+  "infographics": [
+    {
+      "id": "infographic_01_polarimeter",
+      "chapter_id": "ch2_carbohydrates",
+      "target_filename": "assets/infographics/polarimeter_optical_activity.png",
+      "title_ar": "جهاز البولاريمتر والنشاط الضوئي للسكريات",
+      "exam_link": "السؤال الثاني (تكرر 4 مرات): النشاط الضوئي للسكريات مع الأمثلة (جلوكوز +52.5°، فركتوز -92.3°)",
+      "prompt": "Clean modern scientific flat-vector infographic diagram of a laboratory polarimeter optical path on a pure white background. From left to right: a warm glowing light source emitting multi-directional unpolarized light waves, passing through a vertical polarizing prism filter that produces a single vertical plane-polarized light beam, entering a transparent glass sample tube filled with glowing translucent sugar solution, and exiting rotated to the right (clockwise green arrow marked '+' for Dextrorotatory) with a subtle split comparison showing left rotation (counter-clockwise orange arrow marked '-' for Levorotatory) toward a circular degree analyzer dial. Crisp editorial textbook illustration style, emerald green, cobalt blue, and warm amber accents, NO text words, NO Arabic letters, NO chemical formulas, clean negative space for external caption overlays, 16:9 aspect ratio.",
+      "negative_prompt": "text, words, labels, Arabic script, garbled letters, chemical formulas, cluttered background, photorealistic dark studio, watermark",
+      "html_overlay_labels_ar": [
+        "مصدر ضوئي عادي",
+        "المستقطب (ضوء مستقطب في مستوى واحد)",
+        "أنبوبة محلول السكر النشط ضوئياً",
+        "انحراف يميني (+) دكستروز | يساري (-) فركتوز"
+      ]
+    },
+    {
+      "id": "infographic_02_amylose_amylopectin",
+      "chapter_id": "ch2_carbohydrates",
+      "target_filename": "assets/infographics/amylose_vs_amylopectin.png",
+      "title_ar": "الفرق البصري بين سلسلة الأميلوز الخطية والأميلوبكتين المتفرعة",
+      "exam_link": "مثلث القمة (7/7): مقارنة الأميلوز والأميلوبكتين في النشا",
+      "prompt": "Clean modern split-panel scientific vector infographic on a pure white background comparing two starch polymer architectures using glowing stylized hexagonal beads (no chemical symbols). Left panel: a single smooth linear helical chain of emerald-green hexagonal beads coiling gracefully like a spring, symbolizing Amylose (15-20%, linear unbranched). Right panel: a rich tree-like branching network of royal-blue hexagonal beads with warm amber highlight nodes marking regular branch junctions splitting outward, symbolizing Amylopectin (80-85%, branched). Minimalist flat-vector textbook aesthetic, crisp visual contrast, subtle drop shadows, NO words, NO Arabic text, NO letters, NO chemical equations, 16:9 aspect ratio.",
+      "negative_prompt": "text, words, labels, Arabic script, letters, numbers, chemical structures, clutter, dark background, 3D messy noise",
+      "html_overlay_labels_ar": [
+        "الأميلوز: سلسلة خطية لولبية غير متفرعة — روابط α(1→4) فقط — 15–20%",
+        "الأميلوبكتين: شبكة متفرعة كل 25 وحدة — روابط α(1→4) + α(1→6) — 80–85%"
+      ]
+    },
+    {
+      "id": "infographic_03_phospholipid_emulsification",
+      "chapter_id": "ch3_lipids",
+      "target_filename": "assets/infographics/phospholipid_amphipathic.png",
+      "title_ar": "الطبيعة المزدوجة للفوسفوليبيد والاستحلاب",
+      "exam_link": "السؤال الثالث (5 مرات): الليسيثين والسيفالين + أهمية الفوسفوليبيدات في الأغشية والاستحلاب",
+      "prompt": "Clean modern scientific flat-vector infographic on a pure white background showing the dual amphipathic nature of phospholipids and emulsification. Left side: a large magnified stylized phospholipid unit with a glossy royal-blue spherical hydrophilic head surrounded by tiny light-blue water droplets, connected to two wavy golden-amber hydrophobic tails (one straight, one gently kinked) dipping into golden oil droplets. Right side: a neat spherical micelle ring of these phospholipids encapsulating a golden oil droplet at the center while facing outward toward pale cyan water, illustrating emulsification. Crisp modern biology textbook vector art, clean flat shading, NO text, NO words, NO Arabic script, NO chemical formulas, 16:9 aspect ratio.",
+      "negative_prompt": "text, words, labels, Arabic letters, chemical formulas, messy textures, dark background, watermark",
+      "html_overlay_labels_ar": [
+        "رأس قطبي محب للماء (فوسفات + كولين/إيثانول أمين)",
+        "ذيلان غير قطبيين محبان للدهون (أحماض دهنية)",
+        "الاستحلاب: إحاطة قطرة الزيت لتوزيعها في الماء"
+      ]
+    },
+    {
+      "id": "infographic_04_protein_denaturation",
+      "chapter_id": "ch4_proteins",
+      "target_filename": "assets/infographics/protein_denaturation.png",
+      "title_ar": "عملية دنترة البروتين (تحول الهيكل المطوي إلى سلسلة مفكوكة)",
+      "exam_link": "السؤال الثاني (تكرر 3 مرات + 2025/2026): دنترة البروتينات أسبابها ونتائجها",
+      "prompt": "Clean modern scientific flat-vector horizontal transformation diagram on a pure white background illustrating protein denaturation. Left side: a compact, tightly folded 3D-ribbon globular protein structure in vibrant emerald green and royal blue, neatly coiled with tiny glowing dashed hydrogen-bond sparks holding its native functional fold. Center: a bold smooth amber arrow surrounded by minimalist flat icons representing heat flame, pH acid drop, and UV/agitation waves (pure icons, zero text). Right side: the same protein ribbon completely unfolded, stretched, tangled, and aggregated into loose coral-red and muted gray strands, representing loss of biological activity and solubility. Crisp modern scientific illustration, high contrast for printing, NO text, NO words, NO Arabic letters, NO formulas, 16:9 aspect ratio.",
+      "negative_prompt": "text, words, labels, Arabic script, letters, equations, cluttered background, realistic photo, egg photo",
+      "html_overlay_labels_ar": [
+        "بروتين طبيعي مطوي (نشط بيولوجياً وذائب)",
+        "عوامل الدنترة: حرارة، أحماض/قلويات، رج عنيف، أشعة",
+        "سلسلة مفكوكة متخثرة (فقد النشاط الحيوي مع بقاء الروابط الببتيدية)"
+      ]
+    },
+    {
+      "id": "infographic_05_vitamin_deficiency_map",
+      "chapter_id": "ch6_vitamins",
+      "target_filename": "assets/infographics/vitamin_deficiency_body_map.png",
+      "title_ar": "خريطة جسم الإنسان لأعراض نقص الفيتامينات (A, D, K, C, B1)",
+      "exam_link": "السؤال الثاني (تكرر 5 مرات): الفيتامينات الذائبة في الدهون والماء وأعراض نقصها",
+      "prompt": "Clean modern medical editorial vector infographic on a pure white background featuring a minimalist stylized human silhouette in soft slate-blue outline at the center, with 5 neat color-coded circular callout icons connected by thin dotted pointer lines to exact anatomical zones: (1) Eye icon in emerald circle pointing to eyes with big crisp Latin letter 'A' only, (2) Gum/Tooth icon in coral circle pointing to mouth with letter 'C' only, (3) Blood drop/clot icon in crimson circle pointing to arm vessel with letter 'K' only, (4) Bone/skeleton icon in amber circle pointing to leg bones with letter 'D' only, (5) Nerve/neuron spark icon in royal-blue circle pointing to spine/nerves with 'B1' only. Ultra-clean modern textbook iconography, balanced layout, NO sentences, NO Arabic text, NO small words, pure visual mnemonic map, 16:9 aspect ratio.",
+      "negative_prompt": "sentences, paragraphs, Arabic script, garbled text, anatomy gore, photorealistic body, cluttered background, tiny labels",
+      "html_overlay_labels_ar": [
+        "A — العين: العشى الليلي وجفاف العين",
+        "C — اللثة: الإسقربوط ونزيف اللثة",
+        "K — الدم: النزيف وطول زمن التجلط",
+        "D — العظام: الكساح ولين العظام",
+        "B1 — الأعصاب: مرض البري بري والتهاب الأعصاب"
+      ]
+    },
+    {
+      "id": "infographic_06_enzyme_lock_key_insulin",
+      "chapter_id": "ch7_hormones_enzymes",
+      "target_filename": "assets/infographics/enzyme_lock_key_insulin.png",
+      "title_ar": "القفل والمفتاح لتخصص الإنزيمات وعلاقة الإنسولين بإنزيم الجلوكوكينيز",
+      "exam_link": "السؤال الثاني والثالث: تخصص الإنزيمات + علاقة الإنسولين وهرمون النمو بإنزيم الجلوكوكينيز",
+      "prompt": "Clean modern scientific flat-vector two-part conceptual infographic on a pure white background. Top/Left scene: classic Lock-and-Key enzyme specificity shown as a geometric royal-blue enzyme block with a precise triangular-and-curved active site notch fitting seamlessly with a matching emerald-green substrate piece, while a mismatched coral-red square piece bounces away rejected. Bottom/Right scene: a stylized cellular gate/enzyme mechanism where a glowing emerald-green hormone signal key (activation plus icon) switches ON a blue enzyme gear allowing golden glucose hexagons to enter smoothly, contrasted with a small coral-red pause/stop hormone icon showing opposite inhibition. Clean flat-vector textbook style, crisp geometric clarity, NO words, NO Arabic script, NO chemical formulas, 16:9 aspect ratio.",
+      "negative_prompt": "text, words, labels, Arabic text, letters, chemical structures, dark background, messy 3D render",
+      "html_overlay_labels_ar": [
+        "نموذج القفل والمفتاح: لكل إنزيم مادة تفاعل متوافقة هندسياً (E + S → ES → E + P)",
+        "الإنسولين ينشّط إنزيم الجلوكوكينيز ← دخول الجلوكوز للخلية",
+        "هرمون النمو يثبّط الإنزيم ← تأثير معاكس للإنسولين"
+      ]
+    }
+  ]
+}

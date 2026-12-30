@@ -1,0 +1,250 @@
+[
+  {
+    "file": "assets/chem/glucose_open.svg",
+    "filename": "glucose_open.svg",
+    "name_ar": "الجلوكوز (سلسلة مفتوحة)",
+    "formula": "C6H12O6",
+    "core": true,
+    "bytes": 5852
+  },
+  {
+    "file": "assets/chem/glucose_cyclic.svg",
+    "filename": "glucose_cyclic.svg",
+    "name_ar": "الجلوكوز (حلقي α-Pyranose)",
+    "formula": "C6H12O6",
+    "core": true,
+    "bytes": 6084
+  },
+  {
+    "file": "assets/chem/fructose.svg",
+    "filename": "fructose.svg",
+    "name_ar": "الفركتوز (مفتوح وحلقي)",
+    "formula": "C6H12O6",
+    "core": true,
+    "bytes": 8544
+  },
+  {
+    "file": "assets/chem/ribose.svg",
+    "filename": "ribose.svg",
+    "name_ar": "الريبوز (β-D-Ribose)",
+    "formula": "C5H10O5",
+    "core": true,
+    "bytes": 5299
+  },
+  {
+    "file": "assets/chem/deoxyribose.svg",
+    "filename": "deoxyribose.svg",
+    "name_ar": "ديوكسي ريبوز (2-Deoxy-D-ribose)",
+    "formula": "C5H10O4",
+    "core": true,
+    "bytes": 5331
+  },
+  {
+    "file": "assets/chem/maltose.svg",
+    "filename": "maltose.svg",
+    "name_ar": "المالتوز (سكر الشعير)",
+    "formula": "C12H22O11",
+    "core": true,
+    "bytes": 11034
+  },
+  {
+    "file": "assets/chem/lactose.svg",
+    "filename": "lactose.svg",
+    "name_ar": "اللاكتوز (سكر اللبن)",
+    "formula": "C12H22O11",
+    "core": true,
+    "bytes": 11143
+  },
+  {
+    "file": "assets/chem/sucrose.svg",
+    "filename": "sucrose.svg",
+    "name_ar": "السكروز (سكر القصب)",
+    "formula": "C12H22O11",
+    "core": true,
+    "bytes": 10086
+  },
+  {
+    "file": "assets/chem/cellobiose.svg",
+    "filename": "cellobiose.svg",
+    "name_ar": "السيلوبيوز (Cellobiose)",
+    "formula": "C12H22O11",
+    "core": true,
+    "bytes": 10960
+  },
+  {
+    "file": "assets/chem/amylose.svg",
+    "filename": "amylose.svg",
+    "name_ar": "الأميلوز (Amylose)",
+    "formula": "(C6H10O5)n",
+    "core": true,
+    "bytes": 13295
+  },
+  {
+    "file": "assets/chem/amylopectin.svg",
+    "filename": "amylopectin.svg",
+    "name_ar": "الأميلوبكتين (Amylopectin)",
+    "formula": "(C6H10O5)n",
+    "core": true,
+    "bytes": 17497
+  },
+  {
+    "file": "assets/chem/palmitic.svg",
+    "filename": "palmitic.svg",
+    "name_ar": "حامض البالمتيك (Palmitic)",
+    "formula": "C16:0",
+    "core": true,
+    "bytes": 4364
+  },
+  {
+    "file": "assets/chem/stearic.svg",
+    "filename": "stearic.svg",
+    "name_ar": "حامض الستياريك (Stearic)",
+    "formula": "C18:0",
+    "core": true,
+    "bytes": 4582
+  },
+  {
+    "file": "assets/chem/oleic.svg",
+    "filename": "oleic.svg",
+    "name_ar": "حامض الأوليك (Oleic)",
+    "formula": "C18:1 Δ9",
+    "core": true,
+    "bytes": 5098
+  },
+  {
+    "file": "assets/chem/linoleic.svg",
+    "filename": "linoleic.svg",
+    "name_ar": "حامض اللينوليك (Linoleic)",
+    "formula": "C18:2 Δ9,12",
+    "core": true,
+    "bytes": 5534
+  },
+  {
+    "file": "assets/chem/lecithin.svg",
+    "filename": "lecithin.svg",
+    "name_ar": "الليسيثين (Lecithin)",
+    "formula": "Phosphatidylcholine",
+    "core": true,
+    "bytes": 7831
+  },
+  {
+    "file": "assets/chem/cephalin.svg",
+    "filename": "cephalin.svg",
+    "name_ar": "السيفالين (Cephalin)",
+    "formula": "Phosphatidylethanolamine",
+    "core": true,
+    "bytes": 7783
+  },
+  {
+    "file": "assets/chem/alanine.svg",
+    "filename": "alanine.svg",
+    "name_ar": "الألانين (Alanine)",
+    "formula": "C3H7NO2",
+    "core": true,
+    "bytes": 2736
+  },
+  {
+    "file": "assets/chem/cysteine.svg",
+    "filename": "cysteine.svg",
+    "name_ar": "السيستئين (Cysteine)",
+    "formula": "C3H7NO2S",
+    "core": true,
+    "bytes": 3034
+  },
+  {
+    "file": "assets/chem/cystine.svg",
+    "filename": "cystine.svg",
+    "name_ar": "السيستين (Cystine)",
+    "formula": "C6H12N2O4S2",
+    "core": true,
+    "bytes": 4516
+  },
+  {
+    "file": "assets/chem/tyrosine.svg",
+    "filename": "tyrosine.svg",
+    "name_ar": "التيروسين (Tyrosine)",
+    "formula": "C9H11NO3",
+    "core": true,
+    "bytes": 3647
+  },
+  {
+    "file": "assets/chem/aspartic.svg",
+    "filename": "aspartic.svg",
+    "name_ar": "حامض الأسبارتيك (Aspartic)",
+    "formula": "C4H7NO4",
+    "core": true,
+    "bytes": 3009
+  },
+  {
+    "file": "assets/chem/phenylalanine.svg",
+    "filename": "phenylalanine.svg",
+    "name_ar": "فينيل ألانين (Phenylalanine)",
+    "formula": "C9H11NO2",
+    "core": true,
+    "bytes": 3235
+  },
+  {
+    "file": "assets/chem/lysine.svg",
+    "filename": "lysine.svg",
+    "name_ar": "الليسين (Lysine)",
+    "formula": "C6H14N2O2",
+    "core": true,
+    "bytes": 4239
+  },
+  {
+    "file": "assets/chem/uracil.svg",
+    "filename": "uracil.svg",
+    "name_ar": "اليوراسيل (Uracil)",
+    "formula": "C4H4N2O2",
+    "core": true,
+    "bytes": 3609
+  },
+  {
+    "file": "assets/chem/cmp.svg",
+    "filename": "cmp.svg",
+    "name_ar": "CMP (سيتيدين أحادي الفوسفات)",
+    "formula": "C9H14N3O8P",
+    "core": true,
+    "bytes": 10223
+  },
+  {
+    "file": "assets/chem/ump.svg",
+    "filename": "ump.svg",
+    "name_ar": "UMP (يوريدين أحادي الفوسفات)",
+    "formula": "C9H13N2O9P",
+    "core": true,
+    "bytes": 10121
+  },
+  {
+    "file": "assets/chem/glycerol.svg",
+    "filename": "glycerol.svg",
+    "name_ar": "الجلسرول (Glycerol)",
+    "formula": "C3H8O3",
+    "core": false,
+    "bytes": 3101
+  },
+  {
+    "file": "assets/chem/galactose.svg",
+    "filename": "galactose.svg",
+    "name_ar": "الجالاكتوز (Galactose)",
+    "formula": "C6H12O6",
+    "core": false,
+    "bytes": 6090
+  },
+  {
+    "file": "assets/chem/glutamic.svg",
+    "filename": "glutamic.svg",
+    "name_ar": "حامض الجلوتاميك (Glutamic)",
+    "formula": "C5H9NO4",
+    "core": false,
+    "bytes": 3386
+  },
+  {
+    "file": "assets/chem/thymine.svg",
+    "filename": "thymine.svg",
+    "name_ar": "الثايمين (Thymine)",
+    "formula": "C5H6N2O2",
+    "core": false,
+    "bytes": 4007
+  }
+]

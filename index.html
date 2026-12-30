@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة المراجعة النهائية — الكيمياء الحيوية الزراعية 1 | جامعة أسوان</title>
+  <link rel="stylesheet" href="assets/tailwind-offline.css" />
+</head>
+<body>
+  <!-- Print-Only Compact Cover Strip -->
+  <div class="print-only" style="border-bottom: 2px solid #059669; padding-bottom: 6px; margin-bottom: 10px;">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div>
+        <div style="font-size:14pt; font-weight:800; color:#0f172a;">ملخص الفاينل الذكي — الكيمياء الحيوية الزراعية 1</div>
+        <div style="font-size:8.5pt; color:#475569;">جامعة أسوان — كلية الزراعة والموارد الطبيعية | المرجع الحصري: النظري فقط (بدون العملي)</div>
+      </div>
+      <div style="text-align:left; font-size:8pt; color:#047857; font-weight:700;">
+        نسخة الطباعة المضغوطة (18–22 صفحة A4)<br/>31 صيغة كيميائية دقيقة + رادار 7 امتحانات
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Top Header & Navigation (Screen Only) -->
+  <header class="topbar no-print">
+    <div class="container">
+      <div class="flex items-center justify-between gap-2" style="padding: 0.65rem 0 0.25rem;">
+        <div class="flex items-center gap-3">
+          <div class="brand-icon" aria-hidden="true">⚗️</div>
+          <div>
+            <h1 class="font-extrabold text-base" style="margin:0; line-height:1.25;">الكيمياء الحيوية الزراعية 1 — جامعة أسوان</h1>
+            <div class="text-xs muted">منصة المراجعة النهائية + ملخص PDF فائق الذكاء (تعمل Offline 100%)</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" class="btn" title="تبديل الوضع الليلي/النهاري">🌙 ليلي</button>
+          <button id="printPdfBtn" class="btn btn-primary" title="تصدير الملخص المضغوط في 18–22 صفحة A4">🖨️ طباعة / تصدير PDF مضغوط</button>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="أقسام المنصة">
+        <button class="nav-tab active" data-target="dashboard">📊 لوحة القيادة ورادار الامتحانات</button>
+        <button class="nav-tab" data-target="chapters">📚 الأبواب السبعة</button>
+        <button class="nav-tab" data-target="formulas">🧪 معمل الصيغ الكيميائية (س1)</button>
+        <button class="nav-tab" data-target="equations">🧬 بنك المعادلات والمخططات (س2)</button>
+        <button class="nav-tab" data-target="comparisons">📋 مصفوفة المقارنات (س3)</button>
+        <button class="nav-tab" data-target="predictions">📡 رادار تنبؤات 2027</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: 1.1rem; padding-bottom: 2.5rem;">
+    <!-- SECTION 1: DASHBOARD & EXAM RADAR -->
+    <section class="view-panel" data-section="dashboard">
+      <div class="section-header">
+        <h2 class="section-title">📊 لوحة القيادة ورادار الامتحانات</h2>
+        <span class="badge badge-emerald">المرجع: فاينل.txt + predictions.md (النظري فقط)</span>
+      </div>
+      <div id="dashboardMount"></div>
+    </section>
+
+    <!-- SECTION 2: SEVEN CHAPTERS -->
+    <section class="view-panel hidden" data-section="chapters">
+      <div class="section-header">
+        <h2 class="section-title">📚 الأبواب السبعة — بطاقات الفهم السريع</h2>
+        <span class="badge badge-emerald">الأبواب 1–7 مكتملة + شفرات الحفظ + الفخاخ + الإنفوجرافيك</span>
+      </div>
+      <div id="chapterTabs" class="flex flex-wrap gap-2 mb-4 no-print"></div>
+      <div id="chaptersMount"></div>
+    </section>
+
+    <!-- SECTION 3: CHEMICAL FORMULA LAB (QUESTION 1) -->
+    <section class="view-panel hidden" data-section="formulas">
+      <div class="section-header">
+        <h2 class="section-title">🧪 معمل الصيغ الكيميائية (السؤال الأول)</h2>
+        <span id="formulaCount" class="badge badge-emerald">31 مركب</span>
+      </div>
+
+      <div class="filter-bar card mb-4 no-print">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-2">
+            <button class="filter-pill active" data-formula-filter="all">الكل (31)</button>
+            <button class="filter-pill" data-formula-filter="top">🔥 الأكثر تكراراً (3+ مرات)</button>
+            <button class="filter-pill" data-formula-filter="carbohydrates">الكربوهيدرات</button>
+            <button class="filter-pill" data-formula-filter="lipids">الليبيدات</button>
+            <button class="filter-pill" data-formula-filter="amino_acids">الأحماض الأمينية</button>
+            <button class="filter-pill" data-formula-filter="nucleic_acids">القواعد والنيوكليوتيدات</button>
+            <button class="filter-pill" data-formula-filter="ibn_khaldun">🎯 تنبؤات 2027</button>
+          </div>
+          <input id="formulaSearch" class="search-input" type="search" placeholder="ابحث بالعربي أو الإنجليزي (مثل: السيستئين، Oleic، المالتوز)..." />
+        </div>
+      </div>
+
+      <div id="formulasMount" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 print-grid-3"></div>
+    </section>
+
+    <!-- SECTION 4: EQUATIONS & DIAGRAMS BANK (QUESTION 2) -->
+    <section class="view-panel hidden" data-section="equations">
+      <div class="section-header">
+        <h2 class="section-title">🧬 بنك المعادلات والمخططات (السؤال الثاني)</h2>
+        <span class="badge badge-violet">يشمل المخطط التفاعلي للأحماض النووية (7/7)</span>
+      </div>
+      <div id="nucleicTreeMount" class="mb-4"></div>
+      <div id="equationsMount"></div>
+    </section>
+
+    <!-- SECTION 5: COMPARISON MATRIX (QUESTION 3) -->
+    <section class="view-panel hidden" data-section="comparisons">
+      <div class="section-header">
+        <h2 class="section-title">📋 مصفوفة المقارنات الجاهزة للامتحان (السؤال الثالث)</h2>
+        <span class="badge badge-amber">جداول مضغوطة + التركيب الكيميائي</span>
+      </div>
+
+      <div class="filter-bar flex flex-wrap gap-2 mb-4 no-print">
+        <button class="filter-pill active" data-comp-filter="all">جميع المقارنات</button>
+        <button class="filter-pill" data-comp-filter="top">🔥 الأكثر تكراراً + 2025/2026</button>
+        <button class="filter-pill" data-comp-filter="intro">المقدمة</button>
+        <button class="filter-pill" data-comp-filter="carbohydrates">الكربوهيدرات</button>
+        <button class="filter-pill" data-comp-filter="lipids">الليبيدات</button>
+        <button class="filter-pill" data-comp-filter="proteins">البروتينات</button>
+        <button class="filter-pill" data-comp-filter="nucleic_acids">الأحماض النووية</button>
+        <button class="filter-pill" data-comp-filter="vitamins">الفيتامينات</button>
+        <button class="filter-pill" data-comp-filter="hormones_enzymes">الهرمونات والإنزيمات</button>
+      </div>
+
+      <div id="comparisonsMount"></div>
+    </section>
+
+    <!-- SECTION 6: IBN KHALDUN PREDICTIONS & SELF-TEST SIMULATOR -->
+    <section class="view-panel hidden" data-section="predictions">
+      <div class="section-header">
+        <h2 class="section-title">📡 رادار الامتحانات — أقوى تنبؤات 2027</h2>
+        <span class="badge badge-rose">أسئلة الفخاخ + تصحيح فوري</span>
+      </div>
+      <div id="predictionsMount"></div>
+      <div id="quizMount"></div>
+    </section>
+  </main>
+
+  <!-- Zoom Lightbox Modal for Chemical SVGs -->
+  <div id="zoomModal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="flex items-center justify-between mb-2">
+        <h3 id="zoomTitle" class="font-extrabold text-base" style="margin:0;"></h3>
+        <button id="closeModalBtn" class="btn">✕ إغلاق</button>
+      </div>
+      <img id="zoomImg" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Offline Data Bundle (generated from data/chapters_skeleton.json & assets/visual_prompts.json) -->
+  <script src="data/chapters_skeleton.js"></script>
+  <script src="data/chapters_content.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
